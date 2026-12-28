@@ -26,6 +26,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/DeepGhosh46/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [3894-traffic-signal-color](https://github.com/DeepGhosh46/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
@@ -50,4 +51,12 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/DeepGhosh46/LeetCode/tree/master/0042-trapping-rain-water) |
+## Math
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/DeepGhosh46/LeetCode/tree/master/3894-traffic-signal-color) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/DeepGhosh46/LeetCode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
