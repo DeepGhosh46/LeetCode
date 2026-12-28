@@ -5,6 +5,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/DeepGhosh46/LeetCode/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/DeepGhosh46/LeetCode/tree/master/0015-3sum) |
+| [0027-remove-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0027-remove-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -14,6 +15,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/DeepGhosh46/LeetCode/tree/master/0015-3sum) |
+| [0027-remove-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0027-remove-element) |
 ## Sorting
 |  |
 | ------- |
