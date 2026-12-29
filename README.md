@@ -4,6 +4,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/DeepGhosh46/LeetCode/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/DeepGhosh46/LeetCode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/DeepGhosh46/LeetCode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/DeepGhosh46/LeetCode/tree/master/0042-trapping-rain-water) |
@@ -15,6 +16,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/DeepGhosh46/LeetCode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/DeepGhosh46/LeetCode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/DeepGhosh46/LeetCode/tree/master/0042-trapping-rain-water) |
@@ -59,4 +61,8 @@
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/DeepGhosh46/LeetCode/tree/master/3894-traffic-signal-color) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/DeepGhosh46/LeetCode/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
