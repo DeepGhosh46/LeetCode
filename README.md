@@ -29,11 +29,13 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/DeepGhosh46/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/DeepGhosh46/LeetCode/tree/master/0022-generate-parentheses) |
 | [3894-traffic-signal-color](https://github.com/DeepGhosh46/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/DeepGhosh46/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/DeepGhosh46/LeetCode/tree/master/0022-generate-parentheses) |
 ## Linked List
 |  |
 | ------- |
@@ -46,6 +48,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/DeepGhosh46/LeetCode/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/DeepGhosh46/LeetCode/tree/master/0042-trapping-rain-water) |
 ## Stack
 |  |
@@ -67,4 +70,8 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/DeepGhosh46/LeetCode/tree/master/0011-container-with-most-water) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/DeepGhosh46/LeetCode/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
