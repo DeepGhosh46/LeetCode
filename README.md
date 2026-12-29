@@ -18,6 +18,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/DeepGhosh46/LeetCode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/DeepGhosh46/LeetCode/tree/master/0015-3sum) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/DeepGhosh46/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/DeepGhosh46/LeetCode/tree/master/0042-trapping-rain-water) |
 ## Sorting
@@ -36,6 +37,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/DeepGhosh46/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0025-reverse-nodes-in-k-group](https://github.com/DeepGhosh46/LeetCode/tree/master/0025-reverse-nodes-in-k-group) |
 ## Recursion
 |  |
