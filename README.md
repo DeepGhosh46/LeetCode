@@ -74,4 +74,8 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/DeepGhosh46/LeetCode/tree/master/0022-generate-parentheses) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/DeepGhosh46/LeetCode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
