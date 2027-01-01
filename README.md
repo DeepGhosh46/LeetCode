@@ -10,12 +10,14 @@
 | [0027-remove-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/DeepGhosh46/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0169-majority-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/DeepGhosh46/LeetCode/tree/master/0229-majority-element-ii) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/DeepGhosh46/LeetCode/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/DeepGhosh46/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0169-majority-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/DeepGhosh46/LeetCode/tree/master/0229-majority-element-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -30,6 +32,7 @@
 | ------- |
 | [0015-3sum](https://github.com/DeepGhosh46/LeetCode/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/DeepGhosh46/LeetCode/tree/master/0229-majority-element-ii) |
 ## String
 |  |
 | ------- |
@@ -93,8 +96,10 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/DeepGhosh46/LeetCode/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/DeepGhosh46/LeetCode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
