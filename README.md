@@ -9,11 +9,13 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/DeepGhosh46/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/DeepGhosh46/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0169-majority-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0169-majority-element) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/DeepGhosh46/LeetCode/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/DeepGhosh46/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0169-majority-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0169-majority-element) |
 ## Two Pointers
 |  |
 | ------- |
@@ -27,6 +29,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/DeepGhosh46/LeetCode/tree/master/0015-3sum) |
+| [0169-majority-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0169-majority-element) |
 ## String
 |  |
 | ------- |
@@ -82,4 +85,16 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/DeepGhosh46/LeetCode/tree/master/1791-find-center-of-star-graph) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
