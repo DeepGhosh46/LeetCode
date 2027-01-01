@@ -9,6 +9,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/DeepGhosh46/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/DeepGhosh46/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/DeepGhosh46/LeetCode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/DeepGhosh46/LeetCode/tree/master/0229-majority-element-ii) |
 ## Hash Table
@@ -60,6 +61,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/DeepGhosh46/LeetCode/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/DeepGhosh46/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/DeepGhosh46/LeetCode/tree/master/0053-maximum-subarray) |
 ## Stack
 |  |
 | ------- |
@@ -91,6 +93,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/DeepGhosh46/LeetCode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0169-majority-element) |
 ## Counting
 |  |
