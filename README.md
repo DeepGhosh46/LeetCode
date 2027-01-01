@@ -12,6 +12,7 @@
 | [0053-maximum-subarray](https://github.com/DeepGhosh46/LeetCode/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/DeepGhosh46/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0169-majority-element) |
+| [0219-contains-duplicate-ii](https://github.com/DeepGhosh46/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/DeepGhosh46/LeetCode/tree/master/0229-majority-element-ii) |
 ## Hash Table
 |  |
@@ -19,6 +20,7 @@
 | [0001-two-sum](https://github.com/DeepGhosh46/LeetCode/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/DeepGhosh46/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0169-majority-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0169-majority-element) |
+| [0219-contains-duplicate-ii](https://github.com/DeepGhosh46/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/DeepGhosh46/LeetCode/tree/master/0229-majority-element-ii) |
 ## Two Pointers
 |  |
@@ -115,4 +117,8 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/DeepGhosh46/LeetCode/tree/master/0278-first-bad-version) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/DeepGhosh46/LeetCode/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
