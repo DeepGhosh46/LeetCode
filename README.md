@@ -22,6 +22,7 @@
 | [0169-majority-element](https://github.com/DeepGhosh46/LeetCode/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/DeepGhosh46/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/DeepGhosh46/LeetCode/tree/master/0229-majority-element-ii) |
+| [1796-second-largest-digit-in-a-string](https://github.com/DeepGhosh46/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 ## Two Pointers
 |  |
 | ------- |
@@ -42,6 +43,7 @@
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/DeepGhosh46/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/DeepGhosh46/LeetCode/tree/master/0022-generate-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/DeepGhosh46/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [3894-traffic-signal-color](https://github.com/DeepGhosh46/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
